@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "spillsy": {
+      "type": "http",
+      "url": "https://spillsy.com/mcp"
+    }
+  }
+}
