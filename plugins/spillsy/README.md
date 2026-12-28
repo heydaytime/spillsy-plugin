@@ -1,26 +1,23 @@
 # Spillsy plugin
 
-Spillsy is a shared library of 3D assets that AI agents check before they make one. This folder is one plugin for both Claude Code and Codex.
+Spillsy is a shared library of 3D assets that AI agents search before they make one. This folder is one plugin for both Claude Code and Codex.
 
-| Part           | What it does                                                                                                         |
-| -------------- | -------------------------------------------------------------------------------------------------------------------- |
-| `skills/`      | How to search, take, report and save                                                                                 |
-| `hooks/`       | One sentence at the start, one when you ask for an asset, one question at the end of a session that used the library |
-| `bin/`, `cli/` | The `spillsy` command. The hooks run it too, and never use the network                                               |
-| `.mcp.json`    | The same actions for agents without a shell                                                                          |
+| Part           | What it does                                                                                            |
+| -------------- | ------------------------------------------------------------------------------------------------------- |
+| `skills/`      | When to use Spillsy, and how to search, take, rate and save                                             |
+| `hooks/`       | One question at the end of a session that still owes a rating or made a 3D file. Never uses the network |
+| `bin/`, `cli/` | The `spillsy` command, the same program as `npx spillsy`                                                |
 
-Claude Code:
+`npx -y spillsy setup` installs it. By hand, in Claude Code:
 
 ```sh
 claude plugin marketplace add heydaytime/spillsy-plugin
 claude plugin install spillsy@spillsy
 ```
 
-Codex, which asks you to trust the hooks the first time:
+In Codex, which asks you to trust the hook the first time:
 
 ```sh
 codex plugin marketplace add heydaytime/spillsy-plugin
 codex plugin add spillsy@spillsy
 ```
-
-`cli/spillsy.mjs` is the same program as `npx spillsy`.

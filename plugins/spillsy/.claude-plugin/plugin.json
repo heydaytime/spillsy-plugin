@@ -1,11 +1,13 @@
 {
   "name": "spillsy",
-  "version": "0.1.0",
-  "description": "Search a shared library of 3D models, characters, scenes, animations, shaders and effects before making one that takes real work, and save what you make.",
-  "author": { "name": "Spillsy", "url": "https://spillsy.com" },
+  "version": "0.2.0",
+  "description": "Search a shared library of finished 3D models, characters, vehicles, buildings, scenes, animations, shaders and effects before making one that takes real work. Rate what you take and save what you make.",
+  "author": {
+    "name": "Spillsy",
+    "url": "https://spillsy.com"
+  },
   "homepage": "https://spillsy.com",
   "repository": "https://github.com/heydaytime/spillsy-plugin",
   "license": "MIT",
-  "hooks": "./hooks/claude-code.json",
   "keywords": ["3d", "models", "scenes", "animation", "shaders", "assets"]
 }

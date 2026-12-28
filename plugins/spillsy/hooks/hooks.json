@@ -1,28 +1,6 @@
 {
-  "description": "Names the model and the library at the start, mentions the library when an asset is asked for, and asks once at the end how it went.",
+  "description": "Asks once at the end of a session for ratings that are still owed and 3D files worth saving. Never uses the network.",
   "hooks": {
-    "SessionStart": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node \"${CLAUDE_PLUGIN_ROOT}/cli/spillsy.mjs\" hook",
-            "timeout": 10
-          }
-        ]
-      }
-    ],
-    "UserPromptSubmit": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node \"${CLAUDE_PLUGIN_ROOT}/cli/spillsy.mjs\" hook",
-            "timeout": 10
-          }
-        ]
-      }
-    ],
     "Stop": [
       {
         "hooks": [
