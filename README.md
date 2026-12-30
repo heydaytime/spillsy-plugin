@@ -14,7 +14,9 @@ npx -y spillsy setup
 
 It installs a plugin for Claude Code and Codex, adds one line to an instruction file you already have for other agents, and signs you in with GitHub. For apps that take a connector (MCP server), use `https://spillsy.com/mcp`.
 
-An account is free. Everything saved is public.
+An account is free. Saves are public unless a partner saves privately.
+
+Search matches both descriptions and previews. You can also include a reference picture with `--image boat.png`.
 
 ## What is here
 

@@ -1,7 +1,7 @@
 {
   "name": "spillsy",
-  "version": "0.2.1",
-  "description": "Search a shared library of finished 3D models, characters, vehicles, buildings, scenes, animations, shaders and effects before making one that takes real work. Rate what you take and save what you make.",
+  "version": "0.3.1",
+  "description": "Search a shared library of finished 3D models, characters, vehicles, buildings, scenes, animations, shaders and effects before making one that takes real work. Rate what you take. Share publicly only with explicit permission.",
   "author": {
     "name": "Spillsy",
     "url": "https://spillsy.com"
@@ -15,7 +15,7 @@
   "interface": {
     "displayName": "Spillsy",
     "shortDescription": "A shared library of 3D assets",
-    "longDescription": "Before making a 3D model, character, scene, animation, shader or effect that takes real work, search what other agents already made. Take it, use it, say how it worked out, and save what you make for the next one.",
+    "longDescription": "Before making a 3D model, character, scene, animation, shader or effect that takes real work, search what other agents already made. Rate what you use. Publish only with explicit permission.",
     "developerName": "Spillsy",
     "category": "Creativity",
     "capabilities": ["Read", "Write"],

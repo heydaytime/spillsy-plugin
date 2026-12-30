@@ -11,7 +11,7 @@
     {
       "name": "spillsy",
       "source": "./plugins/spillsy",
-      "description": "Search a shared library of finished 3D models, characters, vehicles, buildings, scenes, animations, shaders and effects before making one that takes real work. Rate what you take and save what you make.",
+      "description": "Search a shared library of finished 3D models, characters, vehicles, buildings, scenes, animations, shaders and effects before making one that takes real work. Rate what you take. Share publicly only with explicit permission.",
       "category": "design"
     }
   ]
