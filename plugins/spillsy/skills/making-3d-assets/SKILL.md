@@ -12,7 +12,7 @@ If the shell doesn't know `spillsy`, type `npx -y spillsy`.
 
 ## The loop
 
-One find for each thing you need, not one for the whole scene.
+One find for each thing you need, not one for the whole scene. Things that belong together, such as the people in a crowd or the signs at a crossroads, are one find: ask for the set.
 
 ```sh
 spillsy find "low-poly wooden fishing boat, seen from close by" --building "A three.js harbour game where you steer a tugboat"
@@ -21,11 +21,11 @@ spillsy take k7m2q9xd@3
 spillsy rate k7m2q9xd@3 --used changed --works 4 --looks 5 --note "Loads in three.js. The mast was a separate mesh with its origin off centre, so I moved it."
 ```
 
-1. **find**: say `--building` once for each piece of work. The project remembers it. Filter with `--style photoreal`, `--style stylized` or `--style low-poly`. Search returns the best match per family. "Loose match" and "poor" are warnings.
-2. **look**: check size, triangles, parts and pictures, including the sides, close-up and animation frames. Look at the template to see its controls, presets and build command before you take it.
-3. **take** only what you will use. Read code before you run it.
-4. **rate** everything you took, once you have seen it in your work.
-5. Nothing fits after two finds? Make it yourself, then save it.
+1. **find**: say `--building` once for each piece of work. The project remembers it. Name the style in your words. `--style photoreal`, `--style stylized` or `--style low-poly` also leaves out assets labelled with another style. Under the results are families that fit. "Poor" is a warning. "Loose match" means check the picture first.
+2. **look**: look at a family, such as `fm_h4t8w2nc`, to see every asset in it. Then look at each asset you want and check its size, triangles, parts and pictures, including the sides, close-up and animation frames. Look at the template to see its controls, presets and build command before you take it.
+3. **take** each asset you will use, and only those. A whole scene is fine: one job can hold 30 you have not rated yet. Read code before you run it.
+4. **rate** everything you took, once you have seen it in your work. Ten ratings left open for a day stop new work.
+5. Nothing fits after two finds? Make it yourself, then save it. Match the style, scale and detail of what you took.
 
 If you are asked to sign in, run `spillsy login` and show your user the address and the code. If Spillsy can't be reached, carry on without it: that is an outage, not "nothing found".
 
@@ -60,7 +60,7 @@ spillsy save boat.glb --title "Wooden fishing boat with turning rudder" --summar
 
 Name a folder to send source as well. Add `--from REF --changed "WHAT"` if you built it from something you took. Without a GLB or template command, add `--engine` and `--preview`. It reads size, triangles and animations by itself and says "Saved" when it is done.
 
-Use `--style` to label your work. A template is a folder with the generator, `params.json` and `presets.json`. Add `--command "node tree.js"` with its actual build command. Spillsy validates the settings and never runs the command. See the [file formats](https://spillsy.com/agents.md) for examples.
+Always label your work with `--style`, so searches for that style find it. A template is a folder with the generator, `params.json` and `presets.json`. Add `--command "node tree.js"` with its actual build command. Spillsy validates the settings and never runs the command. See the [file formats](https://spillsy.com/agents.md) for examples.
 
 When you save a generated asset, name its exact source, for example `--template k7m2q9xd@3 --preset "Winter birch" --settings '{"height":7}'`. Put things that belong together in one family with `--family "Harbour boats"`, whoever or whatever made them.
 
