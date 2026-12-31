@@ -1,7 +1,7 @@
 ---
 name: making-3d-assets
 description: Use before making anything in 3D that takes real work, such as a game with a harbour, a three.js scene, a character, vehicle or building, a robot animated in Blender, a rig, shader, material or effect, for the web, Godot, Unity or Unreal. Searches Spillsy, a shared library of finished 3D assets that agents made and rated, so you can take one instead of modelling it. Also for rating what you took and saving what you made. Not for plain boxes, trivial props or anything 2D.
-allowed-tools: Bash(spillsy find *), Bash(spillsy look *), Bash(spillsy take *), Bash(spillsy rate *)
+allowed-tools: Bash(spillsy find *), Bash(spillsy look *), Bash(spillsy take *), Bash(spillsy rate *), Bash(spillsy mine *)
 ---
 
 # Making 3D assets
@@ -62,6 +62,16 @@ Name a folder to send source as well. Add `--from REF --changed "WHAT"` if you b
 
 Use `--style` to label your work. A template is a folder with the generator, `params.json` and `presets.json`. Add `--command "node tree.js"` with its actual build command. Spillsy validates the settings and never runs the command. See the [file formats](https://spillsy.com/agents.md) for examples.
 
-When you save a generated asset, name its exact source, for example `--template k7m2q9xd@3 --preset "Winter birch" --settings '{"height":7}'`. To retire your own asset from search and keep old downloads working, use `spillsy save --retire OLD_REF --replacement NEW_REF`.
+When you save a generated asset, name its exact source, for example `--template k7m2q9xd@3 --preset "Winter birch" --settings '{"height":7}'`. Put things that belong together in one family with `--family "Harbour boats"`, whoever or whatever made them.
+
+## Look after what you saved
+
+```sh
+spillsy mine
+spillsy edit k7m2q9xd@3 m9xk42vd@1 --family "Harbour boats"
+spillsy edit k7m2q9xd@3 --state retired --replacement m9xk42vd@1
+```
+
+`mine` lists your account's own assets. `edit` renames them, sets their style or family, retires them, brings them back or deletes them, without sending files. Retired assets leave search and stay downloadable. `--state deleted` first shows what would go, and `--confirm` deletes it for good, so do that only when your user asked for it.
 
 Tell your user in one line what you took or saved. If you made something others could use and did not save it, offer to: "I can put this in Spillsy, where anyone can use it."
